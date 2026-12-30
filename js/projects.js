@@ -15,22 +15,22 @@ window.PORTFOLIO_PROJECTS = [
       "Trang admin theo dõi thống kê cơ bản."
     ],
     stack: ["Node.js", "Express.js", "EJS", "MongoDB", "OAuth", "SMTP"],
-    repoUrl: "https://github.com/"
+    repoUrl: "https://github.com/PhamDoTrongDai/GitHub_ProjectNodejs"
   },
   {
     index: "02",
     badge: "Frontend / UI",
     title: "Personal Portfolio",
     summary:
-      "Portfolio cá nhân tối giản theo phong cách Glassmorphism, tích hợp đèn bàn điều khiển ánh sáng toàn trang.",
+      "Portfolio cá nhân tối giản theo phong cách hiệu ứng kính mờ, tích hợp đèn bàn điều khiển ánh sáng toàn trang.",
     description:
-      "Tập trung vào sự trung thực, cấu trúc rõ ràng, Copy Email 1 chạm và đèn bàn tương tác đổi 5 màu không dùng âm thanh.",
+      "Porfolio cá nhân, cấu trúc rõ ràng, Có liên kết email và facebook để dễ dàng liên hệ.",
     features: [
-      "Đèn bàn kéo dây bật/tắt làm mờ chữ toàn trang.",
-      "5 màu ánh sáng đồng bộ biến CSS toàn cục.",
-      "Modal chi tiết dự án & nút Copy Email."
+      "Đèn bàn kéo dây bật/tắt làm ẩn hiện thông tin trang web.",
+      "5 màu ánh sáng đồng bộ cho toàn bộ nền của trang web.",
+      "Modal chi tiết dự án"
     ],
-    stack: ["HTML5", "Tailwind CSS", "JavaScript", "Canvas"],
-    repoUrl: "https://github.com/"
+    stack: ["HTML", "CSS", "JavaScript"],
+    repoUrl: "https://github.com/PhamDoTrongDai/GithHub_porfolio"
   }
 ];
